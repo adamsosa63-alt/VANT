@@ -1,0 +1,965 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VANT</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="Tienda Web .CSS">
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header>
+    <nav class="nav-principal">
+          <button class="hamburguesa" id="hamburguesa">☰</button>
+      <ul id="navMenu">
+        <li><a href="#caballeros">Caballeros</a></li>
+        <li><a href="#damas">Damas</a></li>
+        <li><a href="#ninos">Niños</a></li>
+      </ul>
+    </nav>
+
+    <div class="logo">
+    <H1>VANT</H1>
+    </div>
+
+    <div class="header-derecha">
+      <!-- 🔍 BUSCADOR -->
+      <div class="buscador">
+        <input type="text" id="buscador" placeholder="Buscar...">
+        <span class="icono-buscar">🔍</span>
+      </div>
+
+      <button class="btn-modo" id="btnModo">🌙</button>
+      <!-- 🛒 CARRITO -->
+      <div class="carrito-icono" id="carritoIcono">
+        🛒 <span id="contador">0</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== PANEL CARRITO ===== -->
+  <div class="carrito-panel" id="carritoPanel">
+    <div class="carrito-header">
+      <h2>Carrito</h2>
+      <button class="cerrar-carrito" id="cerrarCarrito">✕</button>
+    </div>
+    <ul id="listaCarrito"></ul>
+    <div class="carrito-footer">
+      <p class="total-label">Total: <span id="totalCarrito">$0</span></p>
+      <button id="comprarBtn">Finalizar compra</button>
+    </div>
+  </div>
+
+  <div class="overlay" id="overlay"></div>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <p class="hero-sub"></p>
+    <h2 class="hero-titulo">Viste tu estilo</h2>
+  </section>
+
+  <!-- ===== CABALLEROS ===== -->
+  <section id="caballeros" class="seccion">
+    <h2 class="seccion-titulo">Caballeros</h2>
+
+    <nav class="submenu">
+      <a href="#cab-basica">Interior y básica</a>
+      <a href="#cab-urbana">Urbana / Streetwear</a>
+      <a href="#cab-deportiva">Deportiva</a>
+      <a href="#cab-formal">Formal</a>
+    </nav>
+
+<div class="categoria" id="cab-basica">
+  <h3 class="cat-titulo">Ropa interior y básica</h3>
+  <div class="catalogo">
+
+    <div class="card">
+      <img src="c:\Users\LENOVO\Downloads\OIP.webp" class="img-producto" alt="Boxer">
+      <div class="card-info">
+        <h3>Boxer</h3>
+        <p class="precio" data-precio="50000">$50.000</p>
+        <button class="btn-agregar">Agregar al carrito</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="c:\Users\LENOVO\Downloads\las-8-marcas-de-ropa-interior-masculina-mas-famosas.jpg" class="img-producto" alt="Boxer">
+      <div class="card-info">
+        <h3>Trunks</h3>
+        <p class="precio" data-precio="80000">$80.000</p>
+        <button class="btn-agregar">Agregar al carrito</button>
+      </div>
+    </div>
+
+        <div class="card">
+      <img src="c:\Users\LENOVO\Downloads\51Ft8kpqw1L._SX600_.jpg" class="img-producto" alt="Boxer">
+      <div class="card-info">
+        <h3>Boxers para ciclistas</h3>
+        <p class="precio" data-precio="80000">$80.000</p>
+        <button class="btn-agregar">Agregar al carrito</button>
+      </div>
+    </div>
+     <div class="card">
+      <img src="c:\Users\LENOVO\Downloads\81BsR04pDsL._AC_SL1500_.jpg" class="img-producto" alt="Boxer">
+      <div class="card-info">
+        <h3>Briefs</h3>
+        <p class="precio" data-precio="80000">$80.000</p>
+        <button class="btn-agregar">Agregar al carrito</button>
+      </div>
+    </div>
+ <div class="card">
+      <img src="c:\Users\LENOVO\Downloads\OIP (1).webp" class="img-producto" alt="Boxer">
+      <div class="card-info">
+        <h3>Suspénsorio</h3>
+        <p class="precio" data-precio="80000">$80.000</p>
+        <button class="btn-agregar">Agregar al carrito</button>
+      </div>
+    </div>
+ <div class="card">
+      <img src="c:\Users\LENOVO\Downloads\Natural-Feelings-Boxer-Briefs-Ropa-interior-masculina-Para-hombres-Pack-soft-algodn-Open-Fly-Under.jpg" alt="Boxer">
+      <div class="card-info">
+        <h3>Boxer briefs</h3>
+        <p class="precio" data-precio="80000">$80.000</p>
+        <button class="btn-agregar">Agregar al carrito</button>
+      </div>
+    </div>
+     <div class="card">
+      <img src="c:\Users\LENOVO\Downloads\ee2595139bf8842de5862b4c021f2029.jfif" alt="Boxer">
+      <div class="card-info">
+        <h3>Bikini</h3>
+        <p class="precio" data-precio="80000">$80.000</p>
+        <button class="btn-agregar">Agregar al carrito</button>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+
+
+    <div class="categoria" id="cab-deportiva">
+      <h3 class="cat-titulo">Ropa deportiva</h3>
+      <div class="catalogo">
+        <!-- Productos aquí -->
+            <div class="card">
+      <img src="C:\Users\LENOVO\OneDrive - Unibarranquilla\Producción multimedial\Proyecto_parcial\PRODUCTOS\Ropa de estilo deportivo.webp" alt="estilo deportivo">
+      <div class="card-info">
+        <h3>Ropa de estilo deportivo</h3>
+        <p class="precio" data-precio="80000">$80.000</p>
+        <button class="btn-agregar">Agregar al carrito</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="C:\Users\LENOVO\OneDrive - Unibarranquilla\Producción multimedial\Proyecto_parcial\PRODUCTOS\Ropa deportiva de invierno.webp" alt="deportivo invierno">
+      <div class="card-info">
+        <h3>Ropa deportiva de invierno</h3>
+        <p class="precio" data-precio="80000">$80.000</p>
+        <button class="btn-agregar">Agregar al carrito</button>
+      </div>
+    </div>
+
+ <div class="card">
+      <img src="C:\Users\LENOVO\OneDrive - Unibarranquilla\Producción multimedial\Proyecto_parcial\PRODUCTOS\Ropa para actividades al aire libre.webp" alt="aire libre">
+      <div class="card-info">
+        <h3>Ropa para actividades al aire libre</h3>
+        <p class="precio" data-precio="80000">$80.000</p>
+        <button class="btn-agregar">Agregar al carrito</button>
+      </div>
+    </div>
+
+<div class="card">
+      <img src="C:\Users\LENOVO\OneDrive - Unibarranquilla\Producción multimedial\Proyecto_parcial\PRODUCTOS\Ropa para correr.webp" alt="para correr">
+      <div class="card-info">
+        <h3>Ropa para correr</h3>
+        <p class="precio" data-precio="80000">$80.000</p>
+        <button class="btn-agregar">Agregar al carrito</button>
+      </div>
+    </div>
+
+<div class="card">
+      <img src="C:\Users\LENOVO\OneDrive - Unibarranquilla\Producción multimedial\Proyecto_parcial\PRODUCTOS\ropa para deportes de contacto.webp" alt="deportes de contacto">
+      <div class="card-info">
+        <h3>Deportes de contacto</h3>
+        <p class="precio" data-precio="80000">$80.000</p>
+        <button class="btn-agregar">Agregar al carrito</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="C:\Users\LENOVO\OneDrive - Unibarranquilla\Producción multimedial\Proyecto_parcial\PRODUCTOS\ropa para gimnasio.webp" alt="ropa para gimnasio">
+      <div class="card-info">
+        <h3>Ropa para gimnasio</h3>
+        <p class="precio" data-precio="80000">$80.000</p>
+        <button class="btn-agregar">Agregar al carrito</button>
+      </div>
+    </div>
+
+<div class="card">
+      <img src="C:\Users\LENOVO\OneDrive - Unibarranquilla\Producción multimedial\Proyecto_parcial\PRODUCTOS\Ropa para yoga y pilates.webp" alt="Ropa para yoga y pilates">
+      <div class="card-info">
+        <h3>Ropa para yoga y pilates</h3>
+        <p class="precio" data-precio="80000">$80.000</p>
+        <button class="btn-agregar">Agregar al carrito</button>
+      </div>
+    </div>
+      </div>
+    </div>
+    
+     <div class="categoria" id="cab-urbana">
+      <h3 class="cat-titulo">Ropa urbana / Streetwear</h3>
+      <div class="catalogo">
+        <!-- Productos aquí -->
+
+        <div class="card">
+      <img src="C:\Users\LENOVO\OneDrive - Unibarranquilla\Producción multimedial\Proyecto_parcial\PRODUCTOS\Streetwear.webp" alt="Streetwear">
+      <div class="card-info">
+        <h3>Streetwear</h3>
+        <p class="precio" data-precio="80000">$80.000</p>
+        <button class="btn-agregar">Agregar al carrito</button>
+      </div>
+    </div>
+
+<div class="card">
+      <img src="C:\Users\LENOVO\OneDrive - Unibarranquilla\Producción multimedial\Proyecto_parcial\PRODUCTOS\Prendas básicas.webp" alt="Prendas básicas">
+      <div class="card-info">
+        <h3>Prendas básicas</h3>
+        <p class="precio" data-precio="80000">$80.000</p>
+        <button class="btn-agregar">Agregar al carrito</button>
+      </div>
+    </div>
+
+<div class="card">
+      <img src="C:\Users\LENOVO\OneDrive - Unibarranquilla\Producción multimedial\Proyecto_parcial\PRODUCTOS\Estampados atrevidos.webp" alt="Estampados atrevidos">
+      <div class="card-info">
+        <h3>Estampados atrevidos</h3>
+        <p class="precio" data-precio="80000">$80.000</p>
+        <button class="btn-agregar">Agregar al carrito</button>
+      </div>
+    </div>
+
+<div class="card">
+      <img src="C:\Users\LENOVO\OneDrive - Unibarranquilla\Producción multimedial\Proyecto_parcial\PRODUCTOS\Denim.webp" alt="Denim">
+      <div class="card-info">
+        <h3>Denim</h3>
+        <p class="precio" data-precio="80000">$80.000</p>
+        <button class="btn-agregar">Agregar al carrito</button>
+      </div>
+    </div>
+
+<div class="card">
+      <img src="C:\Users\LENOVO\OneDrive - Unibarranquilla\Producción multimedial\Proyecto_parcial\PRODUCTOS\Elegancia minimalista.webp" alt="Elegancia minimalista">
+      <div class="card-info">
+        <h3>Elegancia minimalista</h3>
+        <p class="precio" data-precio="80000">$80.000</p>
+        <button class="btn-agregar">Agregar al carrito</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="C:\Users\LENOVO\OneDrive - Unibarranquilla\Producción multimedial\Proyecto_parcial\PRODUCTOS\Vaquero recto o loose.webp" alt="Vaquero recto o loose">
+      <div class="card-info">
+        <h3>Vaquero recto o loose</h3>
+        <p class="precio" data-precio="80000">$80.000</p>
+        <button class="btn-agregar">Agregar al carrito</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="C:\Users\LENOVO\OneDrive - Unibarranquilla\Producción multimedial\Proyecto_parcial\PRODUCTOS\Camisetas oversize.webp" alt="Camisetas oversize">
+      <div class="card-info">
+        <h3>Camisetas oversize</h3>
+        <p class="precio" data-precio="80000">$80.000</p>
+        <button class="btn-agregar">Agregar al carrito</button>
+      </div>
+    </div>  </div>
+    </div>
+
+    <div class="categoria" id="cab-formal">
+      <h3 class="cat-titulo">Ropa formal</h3>
+      <div class="catalogo">
+        <!-- Productos aquí -->
+<div class="card">
+      <img src="C:\Users\LENOVO\OneDrive - Unibarranquilla\Producción multimedial\Proyecto_parcial\PRODUCTOS\Athleisure.webp" alt="Athleisure">
+      <div class="card-info">
+        <h3>Athleisure</h3>
+        <p class="precio" data-precio="80000">$80.000</p>
+        <button class="btn-agregar">Agregar al carrito</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="C:\Users\LENOVO\OneDrive - Unibarranquilla\Producción multimedial\Proyecto_parcial\PRODUCTOS\Estilo urbano.webp" alt="Estilo urbano">
+      <div class="card-info">
+        <h3>Estilo urbano</h3>
+        <p class="precio" data-precio="80000">$80.000</p>
+        <button class="btn-agregar">Agregar al carrito</button>
+      </div>
+    </div>
+
+<div class="card">
+      <img src="C:\Users\LENOVO\OneDrive - Unibarranquilla\Producción multimedial\Proyecto_parcial\PRODUCTOS\Traje de chaqué.webp" alt="Traje de chaqué">
+      <div class="card-info">
+        <h3>Traje de chaqué</h3>
+        <p class="precio" data-precio="80000">$80.000</p>
+        <button class="btn-agregar">Agregar al carrito</button>
+      </div>
+    </div>
+
+<div class="card">
+      <img src="C:\Users\LENOVO\OneDrive - Unibarranquilla\Producción multimedial\Proyecto_parcial\PRODUCTOS\Traje de chaqueta cruzada.webp" alt="Traje de chaqueta cruzada">
+      <div class="card-info">
+        <h3>Traje de chaqueta cruzada</h3>
+        <p class="precio" data-precio="80000">$80.000</p>
+        <button class="btn-agregar">Agregar al carrito</button>
+      </div>
+    </div>
+
+<div class="card">
+      <img src="C:\Users\LENOVO\OneDrive - Unibarranquilla\Producción multimedial\Proyecto_parcial\PRODUCTOS\Traje de dos piezas.webp" alt="Traje de dos piezas">
+      <div class="card-info">
+        <h3>Traje de dos piezas</h3>
+        <p class="precio" data-precio="80000">$80.000</p>
+        <button class="btn-agregar">Agregar al carrito</button>
+      </div>
+    </div>
+
+<div class="card">
+      <img src="C:\Users\LENOVO\OneDrive - Unibarranquilla\Producción multimedial\Proyecto_parcial\PRODUCTOS\Traje de tres piezas.webp" alt="Traje de tres piezas">
+      <div class="card-info">
+        <h3>Traje de tres piezas</h3>
+        <p class="precio" data-precio="80000">$80.000</p>
+        <button class="btn-agregar">Agregar al carrito</button>
+      </div>
+    </div>
+
+<div class="card">
+      <img src="C:\Users\LENOVO\OneDrive - Unibarranquilla\Producción multimedial\Proyecto_parcial\PRODUCTOS\Traje esmoquin.webp" alt="Traje esmoquin">
+      <div class="card-info">
+        <h3>Traje esmoquin</h3>
+        <p class="precio" data-precio="80000">$80.000</p>
+        <button class="btn-agregar">Agregar al carrito</button>
+      </div>
+    </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== DAMAS ===== -->
+  <section id="damas" class="seccion">
+    <h2 class="seccion-titulo">Damas</h2>
+
+    <nav class="submenu">
+      <a href="#dam-basica">Interior y básica</a>
+      <a href="#dam-urbana">Urbana / Streetwear</a>
+      <a href="#dam-deportiva">Deportiva</a>
+      <a href="#dam-formal">Formal</a>
+    </nav>
+
+    <div class="categoria" id="dam-basica">
+      <h3 class="cat-titulo">Ropa interior y básica</h3>
+      <div class="catalogo">
+        <!-- Productos aquí -->
+
+        <div class="card">
+      <img src="C:\Users\LENOVO\OneDrive - Unibarranquilla\Producción multimedial\Proyecto_parcial\PRODUCTOS\Tanga.webp" alt="Tanga">
+      <div class="card-info">
+        <h3>Tanga</h3>
+        <p class="precio" data-precio="80000">$80.000</p>
+        <button class="btn-agregar">Agregar al carrito</button>
+      </div>
+    </div>
+
+<div class="card">
+      <img src="C:\Users\LENOVO\OneDrive - Unibarranquilla\Producción multimedial\Proyecto_parcial\PRODUCTOS\Bikini.webp" alt="Bikini">
+      <div class="card-info">
+        <h3>Bikini</h3>
+        <p class="precio" data-precio="80000">$80.000</p>
+        <button class="btn-agregar">Agregar al carrito</button>
+      </div>
+    </div>
+
+<div class="card">
+      <img src="C:\Users\LENOVO\OneDrive - Unibarranquilla\Producción multimedial\Proyecto_parcial\PRODUCTOS\Hipster.webp" alt="Hipster">
+      <div class="card-info">
+        <h3>Hipster</h3>
+        <p class="precio" data-precio="80000">$80.000</p>
+        <button class="btn-agregar">Agregar al carrito</button>
+      </div>
+    </div>
+
+<div class="card">
+      <img src="C:\Users\LENOVO\OneDrive - Unibarranquilla\Producción multimedial\Proyecto_parcial\PRODUCTOS\Boyshorts.webp" alt="Boyshorts">
+      <div class="card-info">
+        <h3>Boyshorts</h3>
+        <p class="precio" data-precio="80000">$80.000</p>
+        <button class="btn-agregar">Agregar al carrito</button>
+      </div>
+    </div>
+    
+    <div class="card">
+      <img src="C:\Users\LENOVO\OneDrive - Unibarranquilla\Producción multimedial\Proyecto_parcial\PRODUCTOS\Culotte.webp" alt="Culotte">
+      <div class="card-info">
+        <h3>Culotte</h3>
+        <p class="precio" data-precio="80000">$80.000</p>
+        <button class="btn-agregar">Agregar al carrito</button>
+      </div>
+    </div>
+    
+    <div class="card">
+      <img src="C:\Users\LENOVO\OneDrive - Unibarranquilla\Producción multimedial\Proyecto_parcial\PRODUCTOS\Bragas moldeadoras.webp" alt="Bragas moldeadoras">
+      <div class="card-info">
+        <h3>Bragas moldeadoras</h3>
+        <p class="precio" data-precio="80000">$80.000</p>
+        <button class="btn-agregar">Agregar al carrito</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="C:\Users\LENOVO\OneDrive - Unibarranquilla\Producción multimedial\Proyecto_parcial\PRODUCTOS\Pantaleta de tiro alto_Corte alto.webp" alt="Pantaleta de tiro alto_Corte alto">
+      <div class="card-info">
+        <h3>Pantaleta de tiro alto_Corte alto</h3>
+        <p class="precio" data-precio="80000">$80.000</p>
+        <button class="btn-agregar">Agregar al carrito</button>
+      </div>
+    </div>
+
+      </div>
+    </div>
+
+    <div class="categoria" id="dam-urbana">
+      <h3 class="cat-titulo">Ropa urbana / Streetwear</h3>
+      <div class="catalogo">
+        <!-- Productos aquí -->
+
+<div class="card">
+      <img src="C:\Users\LENOVO\OneDrive - Unibarranquilla\Producción multimedial\Proyecto_parcial\PRODUCTOS\Athleisure.f.webp" alt="Athleisure_f">
+      <div class="card-info">
+        <h3>Athleisure_f</h3>
+        <p class="precio" data-precio="80000">$80.000</p>
+        <button class="btn-agregar">Agregar al carrito</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="C:\Users\LENOVO\OneDrive - Unibarranquilla\Producción multimedial\Proyecto_parcial\PRODUCTOS\Oversized.webp" alt="Oversized">
+      <div class="card-info">
+        <h3>Oversized</h3>
+        <p class="precio" data-precio="80000">$80.000</p>
+        <button class="btn-agregar">Agregar al carrito</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="C:\Users\LENOVO\OneDrive - Unibarranquilla\Producción multimedial\Proyecto_parcial\PRODUCTOS\Estampados llamativos.webp" alt="Estampados llamativos">
+      <div class="card-info">
+        <h3>Estampados llamativos</h3>
+        <p class="precio" data-precio="80000">$80.000</p>
+        <button class="btn-agregar">Agregar al carrito</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="C:\Users\LENOVO\OneDrive - Unibarranquilla\Producción multimedial\Proyecto_parcial\PRODUCTOS\Prendas sostenibles.webp" alt="Prendas sostenibles">
+      <div class="card-info">
+        <h3>Prendas sostenibles</h3>
+        <p class="precio" data-precio="80000">$80.000</p>
+        <button class="btn-agregar">Agregar al carrito</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="C:\Users\LENOVO\OneDrive - Unibarranquilla\Producción multimedial\Proyecto_parcial\PRODUCTOS\Streetwear femenino equilibrado.webp" alt="Streetwear femenino equilibrado">
+      <div class="card-info">
+        <h3>Streetwear femenino equilibrado</h3>
+        <p class="precio" data-precio="80000">$80.000</p>
+        <button class="btn-agregar">Agregar al carrito</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="C:\Users\LENOVO\OneDrive - Unibarranquilla\Producción multimedial\Proyecto_parcial\PRODUCTOS\Urbano alternativo_grunge suave.webp" alt="Urbano alternativo_grunge suave">
+      <div class="card-info">
+        <h3>Urbano alternativo_grunge suave</h3>
+        <p class="precio" data-precio="80000">$80.000</p>
+        <button class="btn-agregar">Agregar al carrito</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="C:\Users\LENOVO\OneDrive - Unibarranquilla\Producción multimedial\Proyecto_parcial\PRODUCTOS\Urbano minimal.webp" alt="Urbano minimal">
+      <div class="card-info">
+        <h3>Urbano minimal</h3>
+        <p class="precio" data-precio="80000">$80.000</p>
+        <button class="btn-agregar">Agregar al carrito</button>
+      </div>
+    </div>
+      </div>
+    </div>
+
+    <div class="categoria" id="dam-deportiva">
+      <h3 class="cat-titulo">Ropa deportiva</h3>
+      <div class="catalogo">
+        <!-- Productos aquí -->
+
+<div class="card">
+      <img src="c:\Users\LENOVO\Documents\prendas para la web\mallas.jpg" class="img-producto" alt="mallas">
+      <div class="card-info">
+        <h3>mallas</h3>
+        <p class="precio" data-precio="80000">$80.000</p>
+        <button class="btn-agregar">Agregar al carrito</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="c:\Users\LENOVO\Documents\prendas para la web\leggin 2 - copia.jpg" class="img-producto" alt="leggins">
+      <div class="card-info">
+        <h3>leggins</h3>
+        <p class="precio" data-precio="80000">$80.000</p>
+        <button class="btn-agregar">Agregar al carrito</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="c:\Users\LENOVO\Documents\prendas para la web\leggin.webp" class="img-producto" alt="leggins">
+      <div class="card-info">
+        <h3>leggins azules</h3>
+        <p class="precio" data-precio="80000">$80.000</p>
+        <button class="btn-agregar">Agregar al carrito</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="c:\Users\LENOVO\Documents\prendas para la web\short deportivo.webp" class="img-producto" alt="short">
+      <div class="card-info">
+        <h3>short deportivo</h3>
+        <p class="precio" data-precio="80000">$80.000</p>
+        <button class="btn-agregar">Agregar al carrito</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="c:\Users\LENOVO\Documents\prendas para la web\sujetador.avif" class="img-producto" alt="sujetador">
+      <div class="card-info">
+        <h3>sujetador</h3>
+        <p class="precio" data-precio="80000">$80.000</p>
+        <button class="btn-agregar">Agregar al carrito</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="c:\Users\LENOVO\Documents\prendas para la web\tops.jpg" class="img-producto" alt="camisilla">
+      <div class="card-info">
+        <h3>camisilla</h3>
+        <p class="precio" data-precio="80000">$80.000</p>
+        <button class="btn-agregar">Agregar al carrito</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="c:\Users\LENOVO\Documents\prendas para la web\tops 2.webp" class="img-producto" alt="tops">
+      <div class="card-info">
+        <h3>conjunto de tops</h3>
+        <p class="precio" data-precio="80000">$80.000</p>
+        <button class="btn-agregar">Agregar al carrito</button>
+      </div>
+    </div>
+      </div>
+    </div>
+
+    <div class="categoria" id="dam-formal">
+      <h3 class="cat-titulo">Ropa formal</h3>
+      <div class="catalogo">
+        <!-- Productos aquí -->
+         <div class="card">
+      <img src="c:\Users\LENOVO\Documents\prendas para la web\formal 1.webp" class="img-producto" alt="blazer">
+      <div class="card-info">
+        <h3>blazer de doble botonadura</h3>
+        <p class="precio" data-precio="80000">$80.000</p>
+        <button class="btn-agregar">Agregar al carrito</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="c:\Users\LENOVO\Documents\prendas para la web\formal 2.jpg" class="img-producto" alt="blazer">
+      <div class="card-info">
+        <h3>blazer clasico</h3>
+        <p class="precio" data-precio="80000">$80.000</p>
+        <button class="btn-agregar">Agregar al carrito</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="c:\Users\LENOVO\Documents\prendas para la web\formal 3.webp" class="img-producto" alt="conjunto">
+      <div class="card-info">
+        <h3>conjunto de 2 piezas</h3>
+        <p class="precio" data-precio="80000">$80.000</p>
+        <button class="btn-agregar">Agregar al carrito</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="c:\Users\LENOVO\Documents\prendas para la web\formal 4.jpg" class="img-producto" alt="falda">
+      <div class="card-info">
+        <h3>falda de tubo</h3>
+        <p class="precio" data-precio="80000">$80.000</p>
+        <button class="btn-agregar">Agregar al carrito</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="c:\Users\LENOVO\Documents\prendas para la web\formal 5.jpg" class="img-producto" alt="falda">
+      <div class="card-info">
+        <h3>falda tipo lapiz</h3>
+        <p class="precio" data-precio="80000">$80.000</p>
+        <button class="btn-agregar">Agregar al carrito</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="c:\Users\LENOVO\Documents\prendas para la web\formal 6.jpg" class="img-producto" alt="blusa">
+      <div class="card-info">
+        <h3>blusa de cuello con lazo</h3>
+        <p class="precio" data-precio="80000">$80.000</p>
+        <button class="btn-agregar">Agregar al carrito</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="c:\Users\LENOVO\Documents\prendas para la web\formal 7.webp" class="img-producto" alt="vestido">
+      <div class="card-info">
+        <h3>vestido lencero de saten</h3>
+        <p class="precio" data-precio="80000">$80.000</p>
+        <button class="btn-agregar">Agregar al carrito</button>
+      </div>
+    </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== NIÑOS ===== -->
+  <section id="ninos" class="seccion">
+    <h2 class="seccion-titulo">Niños</h2>
+
+    <nav class="submenu">
+      <a href="#nin-basica">Interior y básica</a>
+      <a href="#nin-urbana">Urbana / Streetwear</a>
+      <a href="#nin-deportiva">Deportiva</a>
+      <a href="#nin-formal">Formal</a>
+    </nav>
+
+    <div class="categoria" id="nin-basica">
+      <h3 class="cat-titulo">Ropa interior y básica</h3>
+      <div class="catalogo">
+        <!-- Productos aquí -->
+         <div class="card">
+      <img src="c:\Users\LENOVO\Documents\prendas para la web\niños-interiores.webp" class="img-producto" alt="interiores">
+      <div class="card-info">
+        <h3>boxers para niño</h3>
+        <p class="precio" data-precio="80000">$80.000</p>
+        <button class="btn-agregar">Agregar al carrito</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="c:\Users\LENOVO\Documents\prendas para la web\niños-interiores 2.jpg" class="img-producto" alt="boxers">
+      <div class="card-info">
+        <h3>conjunto de boxers</h3>
+        <p class="precio" data-precio="80000">$80.000</p>
+        <button class="btn-agregar">Agregar al carrito</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="c:\Users\LENOVO\Documents\prendas para la web\niños-interiores 3.jpg" class="img-producto" alt="boxers">
+      <div class="card-info">
+        <h3>boxers sensillos</h3>
+        <p class="precio" data-precio="80000">$80.000</p>
+        <button class="btn-agregar">Agregar al carrito</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="c:\Users\LENOVO\Documents\prendas para la web\niños-interiores 4.jpg" class="img-producto" alt="interiores">
+      <div class="card-info">
+        <h3>interiores para niños</h3>
+        <p class="precio" data-precio="80000">$80.000</p>
+        <button class="btn-agregar">Agregar al carrito</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="c:\Users\LENOVO\Documents\prendas para la web\niñas-interiores 5.jpg" class="img-producto" alt="interiores">
+      <div class="card-info">
+        <h3>conjunto de interiores</h3>
+        <p class="precio" data-precio="80000">$80.000</p>
+        <button class="btn-agregar">Agregar al carrito</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="c:\Users\LENOVO\Documents\prendas para la web\niñas-interiores 6.jpg" class="img-producto" alt="tops interiores">
+      <div class="card-info">
+        <h3>tops interiores</h3>
+        <p class="precio" data-precio="80000">$80.000</p>
+        <button class="btn-agregar">Agregar al carrito</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="c:\Users\LENOVO\Documents\prendas para la web\niñas-interiores 7.webp" class="img-producto" alt="tops">
+      <div class="card-info">
+        <h3>conjunto de tops</h3>
+        <p class="precio" data-precio="80000">$80.000</p>
+        <button class="btn-agregar">Agregar al carrito</button>
+      </div>
+    </div>
+      </div>
+    </div>
+
+    <div class="categoria" id="nin-urbana">
+      <h3 class="cat-titulo">Ropa urbana / Streetwear</h3>
+      <div class="catalogo">
+        <!-- Productos aquí -->
+         <div class="card">
+      <img src="c:\Users\LENOVO\Documents\prendas para la web\niños-urban.jpg" class="img-producto" alt="set urbano">
+      <div class="card-info">
+        <h3>Conjunto Estampado "All-over Print"</h3>
+        <p class="precio" data-precio="80000">$80.000</p>
+        <button class="btn-agregar">Agregar al carrito</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="c:\Users\LENOVO\Documents\prendas para la web\niños-urban 2.jpg" class="img-producto" alt="tracksuit">
+      <div class="card-info">
+        <h3>Conjunto "Tracksuit" minimalista</h3>
+        <p class="precio" data-precio="80000">$80.000</p>
+        <button class="btn-agregar">Agregar al carrito</button>
+      </div>
+    </div>
+    
+    <div class="card">
+      <img src="c:\Users\LENOVO\Documents\prendas para la web\niños-urban 3.avif" class="img-producto" alt="baggy">
+      <div class="card-info">
+        <h3>Outfit Streetwear "Baggy"</h3>
+        <p class="precio" data-precio="80000">$80.000</p>
+        <button class="btn-agregar">Agregar al carrito</button>
+      </div>
+    </div>
+    
+    <div class="card">
+      <img src="c:\Users\LENOVO\Documents\prendas para la web\niños-urban 4.jpg" class="img-producto" alt="pantalon denim">
+      <div class="card-info">
+        <h3>Pantalones Denim "Balloon"</h3>
+        <p class="precio" data-precio="80000">$80.000</p>
+        <button class="btn-agregar">Agregar al carrito</button>
+      </div>
+    </div>
+    
+    <div class="card">
+      <img src="c:\Users\LENOVO\Documents\prendas para la web\niños-urban 5.webp" class="img-producto" alt="pana">
+      <div class="card-info">
+        <h3>Conjunto de Pana (Corduroy) </h3>
+        <p class="precio" data-precio="80000">$80.000</p>
+        <button class="btn-agregar">Agregar al carrito</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="c:\Users\LENOVO\Documents\prendas para la web\niños-urban 6.jpg" class="img-producto" alt="jeans">
+      <div class="card-info">
+        <h3>Jeans "Distressed" de corte ancho</h3>
+        <p class="precio" data-precio="80000">$80.000</p>
+        <button class="btn-agregar">Agregar al carrito</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="c:\Users\LENOVO\Documents\prendas para la web\niños-urban 7.jpg" class="img-producto" alt="oversize">
+      <div class="card-info">
+        <h3>Look "Oversize" con Bermudas</h3>
+        <p class="precio" data-precio="80000">$80.000</p>
+        <button class="btn-agregar">Agregar al carrito</button>
+      </div>
+    </div>
+
+      </div>
+    </div>
+
+    <div class="categoria" id="nin-deportiva">
+      <h3 class="cat-titulo">Ropa deportiva</h3>
+      <div class="catalogo">
+        <!-- Productos aquí -->
+         <div class="card">
+      <img src="c:\Users\LENOVO\Documents\prendas para la web\niños-deportivos.avif" class="img-producto" alt="chandal">
+      <div class="card-info">
+        <h3>Chándal de bloques de color</h3>
+        <p class="precio" data-precio="80000">$80.000</p>
+        <button class="btn-agregar">Agregar al carrito</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="c:\Users\LENOVO\Documents\prendas para la web\niños-deportivos 2.jpg" class="img-producto" alt="chandal de felpa">
+      <div class="card-info">
+        <h3>Conjunto de chándal de felpa</h3>
+        <p class="precio" data-precio="80000">$80.000</p>
+        <button class="btn-agregar">Agregar al carrito</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="c:\Users\LENOVO\Documents\prendas para la web\niños-deportivos 3.jpg" class="img-producto" alt="equipacion escolar">
+      <div class="card-info">
+        <h3>Equipación de entrenamiento escolar</h3>
+        <p class="precio" data-precio="80000">$80.000</p>
+        <button class="btn-agregar">Agregar al carrito</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="c:\Users\LENOVO\Documents\prendas para la web\niños-deportivos 4.jpg" class="img-producto" alt="conjunto de natacion">
+      <div class="card-info">
+        <h3>Conjunto de natación con protección UV</h3>
+        <p class="precio" data-precio="80000">$80.000</p>
+        <button class="btn-agregar">Agregar al carrito</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="c:\Users\LENOVO\Documents\prendas para la web\niños-deportivos 5.jpg" class="img-producto" alt="neopreno">
+      <div class="card-info">
+        <h3>Conjunto de neopreno o térmico para agua</h3>
+        <p class="precio" data-precio="80000">$80.000</p>
+        <button class="btn-agregar">Agregar al carrito</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="c:\Users\LENOVO\Documents\prendas para la web\niños-deportivos 6.webp" class="img-producto" alt="conjunto de yoga">
+      <div class="card-info">
+        <h3>Conjunto de yoga/gym para niña</h3>
+        <p class="precio" data-precio="80000">$80.000</p>
+        <button class="btn-agregar">Agregar al carrito</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="c:\Users\LENOVO\Documents\prendas para la web\niños-deportivos 7.jpg" class="img-producto" alt="seamless">
+      <div class="card-info">
+        <h3>Conjunto deportivo "Seamless" de una pieza</h3>
+        <p class="precio" data-precio="80000">$80.000</p>
+        <button class="btn-agregar">Agregar al carrito</button>
+      </div>
+    </div>
+      </div>
+    </div>
+
+    <div class="categoria" id="nin-formal">
+      <h3 class="cat-titulo">Ropa formal</h3>
+      <div class="catalogo">
+        <!-- Productos aquí -->
+         <div class="card">
+      <img src="c:\Users\LENOVO\Documents\prendas para la web\niños-formal 1.webp" class="img-producto" alt="mono de vestido">
+      <div class="card-info">
+        <h3>Mono de vestir</h3>
+        <p class="precio" data-precio="80000">$80.000</p>
+        <button class="btn-agregar">Agregar al carrito</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="c:\Users\LENOVO\Documents\prendas para la web\niños-formal 2.jpg" class="img-producto" alt="tres piezas">
+      <div class="card-info">
+        <h3>Traje de tres piezas con chaleco</h3>
+        <p class="precio" data-precio="80000">$80.000</p>
+        <button class="btn-agregar">Agregar al carrito</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="c:\Users\LENOVO\Documents\prendas para la web\niños-formal 3.webp" class="img-producto" alt="tirante y pajarita">
+      <div class="card-info">
+        <h3>Conjunto de tirantes y pajarita</h3>
+        <p class="precio" data-precio="80000">$80.000</p>
+        <button class="btn-agregar">Agregar al carrito</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="c:\Users\LENOVO\Documents\prendas para la web\niños-formal 4.webp" class="img-producto" alt="off-white">
+      <div class="card-info">
+        <h3>Traje sastre completo "Off-white"</h3>
+        <p class="precio" data-precio="80000">$80.000</p>
+        <button class="btn-agregar">Agregar al carrito</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="c:\Users\LENOVO\Documents\prendas para la web\niños-formal 5.jpg" class="img-producto" alt="conjunto de chaleco">
+      <div class="card-info">
+        <h3>Conjunto de chaleco sastre y pantalón fluido</h3>
+        <p class="precio" data-precio="80000">$80.000</p>
+        <button class="btn-agregar">Agregar al carrito</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="c:\Users\LENOVO\Documents\prendas para la web\niños-formal 6.webp" class="img-producto" alt="camisa oxford">
+      <div class="card-info">
+        <h3>Camisa Oxford clásica</h3>
+        <p class="precio" data-precio="80000">$80.000</p>
+        <button class="btn-agregar">Agregar al carrito</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="c:\Users\LENOVO\Documents\prendas para la web\niños-formal 7.jpg" class="img-producto" alt="blazer y jeans">
+      <div class="card-info">
+        <h3>Look Blazer y Jeans</h3>
+        <p class="precio" data-precio="80000">$80.000</p>
+        <button class="btn-agregar">Agregar al carrito</button>
+      </div>
+    </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACTO ===== -->
+<section class="seccion" id="contacto">
+  <h2 class="seccion-titulo">Contacto</h2>
+  <form class="formulario" id="formularioContacto" novalidate>
+    <div class="campo">
+      <label for="nombre">Nombre</label>
+      <input type="text" id="nombre" placeholder="Tu nombre">
+      <span class="error" id="errorNombre"></span>
+    </div>
+    <div class="campo">
+      <label for="email">Email</label>
+      <input type="email" id="email" placeholder="tucorreo@email.com">
+      <span class="error" id="errorEmail"></span>
+    </div>
+    <div class="campo">
+      <label for="mensaje">Mensaje</label>
+      <textarea id="mensaje" rows="4" placeholder="Escribe tu mensaje..."></textarea>
+      <span class="error" id="errorMensaje"></span>
+    </div>
+    <button type="submit" class="btn-enviar">Enviar mensaje</button>
+    <p class="exito" id="exitoMensaje"></p>
+  </form>
+</section>
+
+  <footer>
+    <p>© 2025 VANT — Todos los derechos reservados</p>
+  </footer>
+
+  <script src="Tienda Web .js"></script>
+</body>
+</html>
